@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Checkout | TechZone</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <header>
+        <nav class="navbar">
+
+            <h1 class="logo">TechZone</h1>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="product.html">Products</a></li>
+                <li><a href="cart.html">Cart</a></li>
+                <li><a href="checkout.html" aria-current="page">Checkout</a></li>
+            </ul>
+
+        </nav>
+    </header>
+
+
+    <!-- Main Checkout Content -->
+    <main>
+
+        <section class="checkout-section">
+
+            <h2>Checkout</h2>
+
+            <p>Please enter your information to complete your order.</p>
+
+
+            <!-- Checkout Form -->
+            <form class="checkout-form" action="#" method="post">
+
+                <!-- Customer Name -->
+                <label for="name">Full Name:</label>
+
+                <input
+                    type="text"
+                    id="name"
+                    name="name"
+                    placeholder="Enter your full name"
+                    required
+                >
+
+
+                <!-- Phone Number -->
+                <label for="phone">Phone Number:</label>
+
+                <input
+                    type="tel"
+                    id="phone"
+                    name="phone"
+                    placeholder="03XXXXXXXXX"
+                    required
+                >
+
+
+                <!-- Email Address -->
+                <label for="email">Email Address:</label>
+
+                <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="Enter your email"
+                    required
+                >
+
+
+                <!-- City Selection -->
+                <label for="city">Select City:</label>
+
+                <select id="city" name="city" required>
+
+                    <option value="">Choose your city</option>
+                    <option value="Bahawalpur">Bahawalpur</option>
+                    <option value="Lahore">Lahore</option>
+                    <option value="Karachi">Karachi</option>
+                    <option value="Islamabad">Islamabad</option>
+                    <option value="Multan">Multan</option>
+                    <option value="Faisalabad">Faisalabad</option>
+
+                </select>
+
+
+                <!-- Full Address -->
+                <label for="address">Full Address:</label>
+
+                <textarea
+                    id="address"
+                    name="address"
+                    rows="4"
+                    placeholder="Enter your complete delivery address"
+                    required
+                ></textarea>
+
+
+                <!-- Payment Method -->
+                <h3>Payment Method</h3>
+
+
+                <div class="payment-option">
+
+                    <input
+                        type="radio"
+                        id="cod"
+                        name="payment"
+                        value="COD"
+                        required
+                    >
+
+                    <label for="cod">Cash on Delivery</label>
+
+                </div>
+
+
+                <div class="payment-option">
+
+                    <input
+                        type="radio"
+                        id="card"
+                        name="payment"
+                        value="Card"
+                    >
+
+                    <label for="card">Card Payment</label>
+
+                </div>
+
+
+                <!-- Place Order Button -->
+                <button type="submit" class="btn">
+                    Place Order
+                </button>
+
+            </form>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer>
+
+        <p>© 2026 TechZone. All Rights Reserved.</p>
+
+    </footer>
+
+</body>
+
+</html>

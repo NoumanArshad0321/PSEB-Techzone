@@ -1,0 +1,641 @@
+/* =====================================
+   1. BASIC RESET
+===================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* =====================================
+   2. WEBSITE THEME
+===================================== */
+
+:root {
+    --primary-color: #19599e;
+    --secondary-color: #00bcd4;
+    --background-color: #f4f6f9;
+    --text-color: #333333;
+    --white: #ffffff;
+    --border-color: #dddddd;
+    --border-radius: 10px;
+}
+
+
+/* =====================================
+   3. BODY
+===================================== */
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: var(--background-color);
+    color: var(--text-color);
+    line-height: 1.6;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+
+/* =====================================
+   4. NAVIGATION BAR
+===================================== */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    background-color: var(--primary-color);
+    padding: 20px 40px;
+}
+
+.logo {
+    color: var(--white);
+    font-size: 28px;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+.nav-links a {
+    color: var(--white);
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover,
+.nav-links a[aria-current="page"] {
+    color: var(--secondary-color);
+}
+
+
+/* =====================================
+   5. BUTTONS
+===================================== */
+
+.btn {
+    display: inline-block;
+
+    background-color: var(--primary-color);
+    color: var(--white);
+
+    padding: 12px 25px;
+
+    text-decoration: none;
+    border: none;
+    border-radius: 5px;
+
+    cursor: pointer;
+
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.btn:hover {
+    background-color: var(--secondary-color);
+    transform: translateY(-2px);
+}
+
+
+/* =====================================
+   6. HOME PAGE - HERO SECTION
+===================================== */
+
+.hero {
+    text-align: center;
+
+    padding: 100px 20px;
+
+    background-color: var(--secondary-color);
+    color: var(--white);
+}
+
+.hero h2 {
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    margin-bottom: 25px;
+}
+
+
+/* =====================================
+   7. HOME PAGE - PRODUCTS SECTION
+===================================== */
+
+.products {
+    padding: 50px 40px;
+}
+
+.products h2 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+
+/* Product Grid */
+
+.product-grid {
+    display: grid;
+
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+
+    gap: 25px;
+}
+
+
+/* Product Cards */
+
+.product-card {
+    position: relative;
+
+    background-color: var(--white);
+
+    padding: 20px;
+    text-align: center;
+
+    border-radius: var(--border-radius);
+
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+}
+
+.product-card img {
+    width: 100%;
+    height: 200px;
+
+    object-fit: cover;
+
+    border-radius: 5px;
+
+    margin-bottom: 15px;
+}
+
+.product-card h3 {
+    margin-bottom: 10px;
+}
+
+.product-card p {
+    margin-bottom: 15px;
+    font-weight: bold;
+    color: var(--primary-color);
+}
+
+
+/* SALE Badge */
+
+.sale-badge {
+    position: absolute;
+
+    top: 15px;
+    left: 15px;
+
+    background-color: #e53935;
+    color: var(--white);
+
+    padding: 5px 12px;
+
+    border-radius: 5px;
+
+    font-size: 12px;
+    font-weight: bold;
+}
+
+
+/* =====================================
+   8. PRODUCT DETAILS PAGE
+===================================== */
+
+.product-details {
+    display: flex;
+    align-items: center;
+
+    gap: 50px;
+
+    max-width: 1100px;
+
+    margin: 60px auto;
+    padding: 30px;
+
+    background-color: var(--white);
+
+    border-radius: var(--border-radius);
+
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+}
+
+.product-image {
+    flex: 1;
+    min-width: 0;
+}
+
+.product-image img {
+    width: 100%;
+    height: 400px;
+
+    object-fit: cover;
+
+    border-radius: var(--border-radius);
+}
+
+.product-info {
+    flex: 1;
+    min-width: 0;
+}
+
+.product-info h2 {
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.product-info h3 {
+    color: var(--primary-color);
+
+    font-size: 25px;
+
+    margin-bottom: 20px;
+}
+
+.product-info p {
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+
+.product-info .old-price {
+    text-decoration: line-through;
+    color: gray;
+    margin-bottom: 5px;
+}
+
+.product-info label {
+    display: block;
+
+    margin-bottom: 8px;
+
+    font-weight: bold;
+}
+
+.product-info select,
+.product-info input {
+    padding: 10px;
+
+    border: 1px solid var(--border-color);
+
+    border-radius: 5px;
+
+    font-size: 15px;
+}
+
+
+/* =====================================
+   9. SHOPPING CART PAGE
+===================================== */
+
+.cart-section {
+    padding: 50px 40px;
+}
+
+.cart-section h2 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+
+/* Cart Table */
+
+.cart-table {
+    width: 100%;
+
+    border-collapse: collapse;
+
+    background-color: var(--white);
+}
+
+.cart-table th {
+    background-color: var(--primary-color);
+
+    color: var(--white);
+
+    padding: 15px;
+}
+
+.cart-table td {
+    padding: 15px;
+
+    text-align: center;
+
+    border-bottom: 1px solid var(--border-color);
+}
+
+
+/* Alternate Table Rows */
+
+.cart-table tbody tr:nth-child(even) {
+    background-color: #f0f4f8;
+}
+
+
+/* Cart Product Images */
+
+.cart-table img {
+    width: 80px;
+    height: 70px;
+
+    object-fit: cover;
+
+    border-radius: 5px;
+
+    margin: auto;
+}
+
+
+/* Order Summary */
+
+.order-summary {
+    max-width: 400px;
+
+    margin: 40px 0 0 auto;
+
+    background-color: var(--white);
+
+    padding: 25px;
+
+    border-radius: var(--border-radius);
+
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.order-summary h2 {
+    text-align: left;
+}
+
+.summary-row {
+    display: flex;
+
+    justify-content: space-between;
+
+    gap: 15px;
+
+    padding: 12px 0;
+
+    border-bottom: 1px solid var(--border-color);
+}
+
+.order-summary .btn {
+    width: 100%;
+    text-align: center;
+}
+
+
+/* =====================================
+   10. CHECKOUT PAGE
+===================================== */
+
+.checkout-section {
+    max-width: 650px;
+
+    margin: 50px auto;
+
+    padding: 35px;
+
+    background-color: var(--white);
+
+    border-radius: var(--border-radius);
+
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.checkout-section h2 {
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.checkout-section > p {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+
+/* Checkout Form */
+
+.checkout-form {
+    display: flex;
+    flex-direction: column;
+}
+
+.checkout-form label {
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.checkout-form input,
+.checkout-form select,
+.checkout-form textarea {
+
+    width: 100%;
+
+    padding: 12px;
+
+    margin-bottom: 20px;
+
+    border: 1px solid var(--border-color);
+
+    border-radius: 5px;
+
+    font-size: 15px;
+    font-family: Arial, sans-serif;
+}
+
+
+/* Input Focus Effect */
+
+.checkout-form input:focus,
+.checkout-form select:focus,
+.checkout-form textarea:focus {
+
+    outline: none;
+
+    border-color: var(--secondary-color);
+
+    box-shadow: 0 0 5px rgba(0, 188, 212, 0.4);
+}
+
+
+/* Payment Options */
+
+.checkout-form h3 {
+    margin: 15px 0;
+}
+
+.payment-option {
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    margin-bottom: 15px;
+}
+
+.payment-option input {
+    width: auto;
+    margin: 0;
+}
+
+.payment-option label {
+    margin: 0;
+}
+
+
+/* Place Order Button */
+
+.checkout-form button {
+    width: 100%;
+
+    border: none;
+
+    cursor: pointer;
+
+    font-size: 16px;
+}
+
+
+/* =====================================
+   11. FOOTER
+===================================== */
+
+footer {
+    background-color: var(--primary-color);
+
+    color: var(--white);
+
+    text-align: center;
+
+    padding: 20px;
+
+    margin-top: 40px;
+}
+
+
+/* =====================================
+   12. TABLET RESPONSIVE DESIGN
+===================================== */
+
+@media screen and (max-width: 768px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .product-details {
+        flex-direction: column;
+
+        margin: 30px 15px;
+    }
+
+    .product-image {
+        width: 100%;
+    }
+
+    .product-image img {
+        height: 300px;
+    }
+
+    .cart-section {
+        padding: 30px 15px;
+
+        overflow-x: auto;
+    }
+
+    .cart-table {
+        min-width: 650px;
+    }
+
+    .checkout-section {
+        margin: 30px 15px;
+    }
+
+}
+
+
+/* =====================================
+   13. MOBILE RESPONSIVE DESIGN
+===================================== */
+
+@media screen and (max-width: 480px) {
+
+    .navbar {
+        padding: 20px 10px;
+    }
+
+    .logo {
+        font-size: 24px;
+    }
+
+    .nav-links {
+        gap: 12px;
+
+        flex-wrap: wrap;
+
+        justify-content: center;
+    }
+
+    .nav-links a {
+        font-size: 14px;
+    }
+
+    .hero {
+        padding: 60px 15px;
+    }
+
+    .hero h2 {
+        font-size: 25px;
+    }
+
+    .products {
+        padding: 30px 15px;
+    }
+
+    .product-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .product-details {
+        margin: 20px 10px;
+        padding: 15px;
+    }
+
+    .product-image img {
+        height: 250px;
+    }
+
+    .product-info h2 {
+        font-size: 24px;
+    }
+
+    .checkout-section {
+        padding: 20px;
+    }
+
+    .order-summary {
+        width: 100%;
+    }
+
+}

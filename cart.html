@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Shopping Cart | TechZone</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <header>
+        <nav class="navbar">
+
+            <h1 class="logo">TechZone</h1>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="product.html">Products</a></li>
+                <li><a href="cart.html" aria-current="page">Cart</a></li>
+                <li><a href="checkout.html">Checkout</a></li>
+            </ul>
+
+        </nav>
+    </header>
+
+
+    <!-- Main Cart Content -->
+    <main>
+
+        <section class="cart-section">
+
+            <h2>My Shopping Cart</h2>
+
+            <p>Review your selected products before checkout.</p>
+
+
+            <!-- Shopping Cart Table -->
+            <table class="cart-table">
+
+                <thead>
+                    <tr>
+                        <th scope="col">Product</th>
+                        <th scope="col">Name</th>
+                        <th scope="col">Price</th>
+                        <th scope="col">Quantity</th>
+                        <th scope="col">Subtotal</th>
+                    </tr>
+                </thead>
+
+
+                <tbody>
+
+                    <!-- First Product -->
+                    <tr>
+
+                        <td>
+                            <img src="images/headphones.jpg"
+                                 alt="Wireless Headphones">
+                        </td>
+
+                        <td>Wireless Headphones</td>
+
+                        <td>Rs 2,499</td>
+
+                        <td>1</td>
+
+                        <td>Rs 2,499</td>
+
+                    </tr>
+
+
+                    <!-- Second Product -->
+                    <tr>
+
+                        <td>
+                            <img src="images/charger.jpg"
+                                 alt="Fast Charger">
+
+                        </td>
+
+                        <td>Fast Charger</td>
+
+                        <td>Rs 1,299</td>
+
+                        <td>2</td>
+
+                        <td>Rs 2,598</td>
+
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+
+            <!-- Order Summary -->
+            <div class="order-summary">
+
+                <h2>Order Summary</h2>
+
+                <div class="summary-row">
+
+                    <span>Subtotal:</span>
+
+                    <span>Rs 5,097</span>
+
+                </div>
+
+
+                <div class="summary-row">
+
+                    <span>Delivery Charges:</span>
+
+                    <span>Rs 200</span>
+
+                </div>
+
+
+                <div class="summary-row">
+
+                    <strong>Grand Total:</strong>
+
+                    <strong>Rs 5,297</strong>
+
+                </div>
+
+
+                <!-- Checkout Button -->
+                <a href="checkout.html" class="btn">
+                    Proceed to Checkout
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer>
+
+        <p>© 2026 TechZone. All Rights Reserved.</p>
+
+    </footer>
+
+</body>
+
+</html>
